@@ -1,0 +1,8 @@
+streamlit
+faster-whisper
+chromadb
+ollama
+torch
+pyannote.audio
+scipy
+numpy

@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Local databases and generated data
+privatalk_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Audio files and recordings
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+# Build and distribution files
+.dist/
+dist/
+build/
+
+# Python environment files
+pyvenv.cfg
